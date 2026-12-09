@@ -10,7 +10,7 @@ ViCo keeps a CLIP model frozen and scores every image with three views:
 
 Each view gives cosine-similarity scores, and the scores are added with weights chosen on the base classes. Nothing is trained by gradient descent, and a new session only adds class references.
 
-This repository contains the code only. It does not contain any dataset, image, extracted feature, or model checkpoint.
+The four benchmarks are public and are downloaded from their original sources (see Datasets below). The label corrections and the list of removed files used to build the evaluation split are in `data/`.
 
 ## Requirements
 
@@ -22,9 +22,16 @@ This repository contains the code only. It does not contain any dataset, image, 
 pip install -r requirements.txt
 ```
 
-## Data layout (not included)
+## Datasets
 
-Download the four benchmarks from their authors: CUB-200-2011, Stanford Cars, Stanford Dogs, and FGVC-Aircraft. Put the images in one folder per dataset, for example:
+The four fine-grained benchmarks are publicly available from their authors:
+
+- CUB-200-2011: https://www.vision.caltech.edu/datasets/cub_200_2011/
+- Stanford Cars: https://ai.stanford.edu/~jkrause/cars/car_dataset.html
+- Stanford Dogs: http://vision.stanford.edu/aditya86/ImageNetDogs/
+- FGVC-Aircraft: https://www.robots.ox.ac.uk/~vgg/data/fgvc-aircraft/
+
+Download and extract each dataset, with the images in one folder per dataset, for example:
 
 ```
 data_root/
@@ -88,7 +95,7 @@ data/       label corrections and the list of removed files
 
 ## License
 
-No license has been chosen yet. Until a license file is added, all rights are reserved.
+Released under the MIT License (see `LICENSE`).
 
 ## Citation
 
