@@ -1,0 +1,578 @@
+{
+  "cars_excluded_rows": [
+    {
+      "released_zero_based_row": 674,
+      "id": "15101153.jpg",
+      "class_token": "Dodge Caravan Minivan 1997",
+      "reason": "same released image identity has conflicting semantic labels"
+    },
+    {
+      "released_zero_based_row": 728,
+      "id": "16100128.jpg",
+      "class_token": "Acura Integra Type R 2001",
+      "reason": "same released image identity has conflicting semantic labels"
+    },
+    {
+      "released_zero_based_row": 8027,
+      "id": "15101153.jpg",
+      "class_token": "Dodge Charger SRT-8 2009",
+      "reason": "same released image identity has conflicting semantic labels"
+    },
+    {
+      "released_zero_based_row": 8783,
+      "id": "16100128.jpg",
+      "class_token": "Audi A5 Coupe 2012",
+      "reason": "same released image identity has conflicting semantic labels"
+    }
+  ],
+  "aircraft_semantic_map": [
+    {
+      "class_id": 0,
+      "class_name": "F/A-18",
+      "class_token": "F"
+    },
+    {
+      "class_id": 1,
+      "class_name": "E-195",
+      "class_token": "E-195"
+    },
+    {
+      "class_id": 2,
+      "class_name": "A340-500",
+      "class_token": "A340-500"
+    },
+    {
+      "class_id": 3,
+      "class_name": "737-400",
+      "class_token": "737-400"
+    },
+    {
+      "class_id": 4,
+      "class_name": "A300B4",
+      "class_token": "A300B4"
+    },
+    {
+      "class_id": 5,
+      "class_name": "PA-28",
+      "class_token": "PA-28"
+    },
+    {
+      "class_id": 6,
+      "class_name": "Falcon 900",
+      "class_token": "Falcon 900"
+    },
+    {
+      "class_id": 7,
+      "class_name": "Gulfstream V",
+      "class_token": "Gulfstream V"
+    },
+    {
+      "class_id": 8,
+      "class_name": "C-130",
+      "class_token": "C-130"
+    },
+    {
+      "class_id": 9,
+      "class_name": "747-400",
+      "class_token": "747-400"
+    },
+    {
+      "class_id": 10,
+      "class_name": "757-300",
+      "class_token": "757-300"
+    },
+    {
+      "class_id": 11,
+      "class_name": "Saab 2000",
+      "class_token": "Saab 2000"
+    },
+    {
+      "class_id": 12,
+      "class_name": "Eurofighter Typhoon",
+      "class_token": "Eurofighter Typhoon"
+    },
+    {
+      "class_id": 13,
+      "class_name": "Il-76",
+      "class_token": "Il-76"
+    },
+    {
+      "class_id": 14,
+      "class_name": "MD-87",
+      "class_token": "MD-87"
+    },
+    {
+      "class_id": 15,
+      "class_name": "Beechcraft 1900",
+      "class_token": "Beechcraft 1900"
+    },
+    {
+      "class_id": 16,
+      "class_name": "CRJ-200",
+      "class_token": "CRJ-200"
+    },
+    {
+      "class_id": 17,
+      "class_name": "DHC-8-300",
+      "class_token": "DHC-8-300"
+    },
+    {
+      "class_id": 18,
+      "class_name": "Embraer Legacy 600",
+      "class_token": "Embraer Legacy 600"
+    },
+    {
+      "class_id": 19,
+      "class_name": "E-190",
+      "class_token": "E-190"
+    },
+    {
+      "class_id": 20,
+      "class_name": "A340-300",
+      "class_token": "A340-300"
+    },
+    {
+      "class_id": 21,
+      "class_name": "A330-200",
+      "class_token": "A330-200"
+    },
+    {
+      "class_id": 22,
+      "class_name": "ATR-42",
+      "class_token": "ATR-42"
+    },
+    {
+      "class_id": 23,
+      "class_name": "737-900",
+      "class_token": "737-900"
+    },
+    {
+      "class_id": 24,
+      "class_name": "737-700",
+      "class_token": "737-700"
+    },
+    {
+      "class_id": 25,
+      "class_name": "L-1011",
+      "class_token": "L-1011"
+    },
+    {
+      "class_id": 26,
+      "class_name": "Yak-42",
+      "class_token": "Yak-42"
+    },
+    {
+      "class_id": 27,
+      "class_name": "CRJ-900",
+      "class_token": "CRJ-900"
+    },
+    {
+      "class_id": 28,
+      "class_name": "Global Express",
+      "class_token": "Global Express"
+    },
+    {
+      "class_id": 29,
+      "class_name": "An-12",
+      "class_token": "An-12"
+    },
+    {
+      "class_id": 30,
+      "class_name": "727-200",
+      "class_token": "727-200"
+    },
+    {
+      "class_id": 31,
+      "class_name": "737-300",
+      "class_token": "737-300"
+    },
+    {
+      "class_id": 32,
+      "class_name": "767-400",
+      "class_token": "767-400"
+    },
+    {
+      "class_id": 33,
+      "class_name": "Tu-154",
+      "class_token": "Tu-154"
+    },
+    {
+      "class_id": 34,
+      "class_name": "E-170",
+      "class_token": "E-170"
+    },
+    {
+      "class_id": 35,
+      "class_name": "A340-600",
+      "class_token": "A340-600"
+    },
+    {
+      "class_id": 36,
+      "class_name": "C-47",
+      "class_token": "C-47"
+    },
+    {
+      "class_id": 37,
+      "class_name": "MD-80",
+      "class_token": "MD-80"
+    },
+    {
+      "class_id": 38,
+      "class_name": "707-320",
+      "class_token": "707-320"
+    },
+    {
+      "class_id": 39,
+      "class_name": "737-800",
+      "class_token": "737-800"
+    },
+    {
+      "class_id": 40,
+      "class_name": "DH-82",
+      "class_token": "DH-82"
+    },
+    {
+      "class_id": 41,
+      "class_name": "Falcon 2000",
+      "class_token": "Falcon 2000"
+    },
+    {
+      "class_id": 42,
+      "class_name": "Dornier 328",
+      "class_token": "Dornier 328"
+    },
+    {
+      "class_id": 43,
+      "class_name": "DC-8",
+      "class_token": "DC-8"
+    },
+    {
+      "class_id": 44,
+      "class_name": "MD-11",
+      "class_token": "MD-11"
+    },
+    {
+      "class_id": 45,
+      "class_name": "BAE 146-300",
+      "class_token": "BAE 146-300"
+    },
+    {
+      "class_id": 46,
+      "class_name": "Fokker 100",
+      "class_token": "Fokker 100"
+    },
+    {
+      "class_id": 47,
+      "class_name": "SR-20",
+      "class_token": "SR-20"
+    },
+    {
+      "class_id": 48,
+      "class_name": "A380",
+      "class_token": "A380"
+    },
+    {
+      "class_id": 49,
+      "class_name": "Hawk T1",
+      "class_token": "Hawk T1"
+    },
+    {
+      "class_id": 50,
+      "class_name": "Saab 340",
+      "class_token": "Saab 340"
+    },
+    {
+      "class_id": 51,
+      "class_name": "757-200",
+      "class_token": "757-200"
+    },
+    {
+      "class_id": 52,
+      "class_name": "Cessna 208",
+      "class_token": "Cessna 208"
+    },
+    {
+      "class_id": 53,
+      "class_name": "Fokker 70",
+      "class_token": "Fokker 70"
+    },
+    {
+      "class_id": 54,
+      "class_name": "CRJ-700",
+      "class_token": "CRJ-700"
+    },
+    {
+      "class_id": 55,
+      "class_name": "767-200",
+      "class_token": "767-200"
+    },
+    {
+      "class_id": 56,
+      "class_name": "737-500",
+      "class_token": "737-500"
+    },
+    {
+      "class_id": 57,
+      "class_name": "A320",
+      "class_token": "A320"
+    },
+    {
+      "class_id": 58,
+      "class_name": "Tornado",
+      "class_token": "Tornado"
+    },
+    {
+      "class_id": 59,
+      "class_name": "737-200",
+      "class_token": "737-200"
+    },
+    {
+      "class_id": 60,
+      "class_name": "ATR-72",
+      "class_token": "ATR-72"
+    },
+    {
+      "class_id": 61,
+      "class_name": "Tu-134",
+      "class_token": "Tu-134"
+    },
+    {
+      "class_id": 62,
+      "class_name": "767-300",
+      "class_token": "767-300"
+    },
+    {
+      "class_id": 63,
+      "class_name": "DR-400",
+      "class_token": "DR-400"
+    },
+    {
+      "class_id": 64,
+      "class_name": "F-16A/B",
+      "class_token": "F-16A"
+    },
+    {
+      "class_id": 65,
+      "class_name": "MD-90",
+      "class_token": "MD-90"
+    },
+    {
+      "class_id": 66,
+      "class_name": "DC-3",
+      "class_token": "DC-3"
+    },
+    {
+      "class_id": 67,
+      "class_name": "A330-300",
+      "class_token": "A330-300"
+    },
+    {
+      "class_id": 68,
+      "class_name": "A318",
+      "class_token": "A318"
+    },
+    {
+      "class_id": 69,
+      "class_name": "DC-6",
+      "class_token": "DC-6"
+    },
+    {
+      "class_id": 70,
+      "class_name": "777-300",
+      "class_token": "777-300"
+    },
+    {
+      "class_id": 71,
+      "class_name": "EMB-120",
+      "class_token": "EMB-120"
+    },
+    {
+      "class_id": 72,
+      "class_name": "Model B200",
+      "class_token": "Model B200"
+    },
+    {
+      "class_id": 73,
+      "class_name": "ERJ 145",
+      "class_token": "ERJ 145"
+    },
+    {
+      "class_id": 74,
+      "class_name": "DHC-1",
+      "class_token": "DHC-1"
+    },
+    {
+      "class_id": 75,
+      "class_name": "DC-10",
+      "class_token": "DC-10"
+    },
+    {
+      "class_id": 76,
+      "class_name": "A310",
+      "class_token": "A310"
+    },
+    {
+      "class_id": 77,
+      "class_name": "A321",
+      "class_token": "A321"
+    },
+    {
+      "class_id": 78,
+      "class_name": "A340-200",
+      "class_token": "A340-200"
+    },
+    {
+      "class_id": 79,
+      "class_name": "BAE 146-200",
+      "class_token": "BAE 146-200"
+    },
+    {
+      "class_id": 80,
+      "class_name": "Boeing 717",
+      "class_token": "Boeing 717"
+    },
+    {
+      "class_id": 81,
+      "class_name": "Fokker 50",
+      "class_token": "Fokker 50"
+    },
+    {
+      "class_id": 82,
+      "class_name": "BAE-125",
+      "class_token": "BAE-125"
+    },
+    {
+      "class_id": 83,
+      "class_name": "Spitfire",
+      "class_token": "Spitfire"
+    },
+    {
+      "class_id": 84,
+      "class_name": "ERJ 135",
+      "class_token": "ERJ 135"
+    },
+    {
+      "class_id": 85,
+      "class_name": "Challenger 600",
+      "class_token": "Challenger 600"
+    },
+    {
+      "class_id": 86,
+      "class_name": "737-600",
+      "class_token": "737-600"
+    },
+    {
+      "class_id": 87,
+      "class_name": "747-200",
+      "class_token": "747-200"
+    },
+    {
+      "class_id": 88,
+      "class_name": "DHC-6",
+      "class_token": "DHC-6"
+    },
+    {
+      "class_id": 89,
+      "class_name": "Metroliner",
+      "class_token": "Metroliner"
+    },
+    {
+      "class_id": 90,
+      "class_name": "A319",
+      "class_token": "A319"
+    },
+    {
+      "class_id": 91,
+      "class_name": "Cessna 560",
+      "class_token": "Cessna 560"
+    },
+    {
+      "class_id": 92,
+      "class_name": "Gulfstream IV",
+      "class_token": "Gulfstream IV"
+    },
+    {
+      "class_id": 93,
+      "class_name": "DC-9-30",
+      "class_token": "DC-9-30"
+    },
+    {
+      "class_id": 94,
+      "class_name": "747-100",
+      "class_token": "747-100"
+    },
+    {
+      "class_id": 95,
+      "class_name": "777-200",
+      "class_token": "777-200"
+    },
+    {
+      "class_id": 96,
+      "class_name": "DHC-8-100",
+      "class_token": "DHC-8-100"
+    },
+    {
+      "class_id": 97,
+      "class_name": "Cessna 172",
+      "class_token": "Cessna 172"
+    },
+    {
+      "class_id": 98,
+      "class_name": "Cessna 525",
+      "class_token": "Cessna 525"
+    },
+    {
+      "class_id": 99,
+      "class_name": "747-300",
+      "class_token": "747-300"
+    }
+  ],
+  "aircraft_audit": {
+    "train_test_overlap": 0,
+    "missing_images": 0,
+    "supports_valid": true,
+    "independently_assigned_test_label_mismatch_indices": [
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99
+    ],
+    "csv_name_corrections": {
+      "F": "F/A-18",
+      "F-16A": "F-16A/B"
+    },
+    "aircraft_verified_against_official_annotations": true
+  }
+}

@@ -1,0 +1,1633 @@
+{
+ "cub200": [
+  {
+   "file": "058.Pigeon_Guillemot/Pigeon_Guillemot_0081_40339.jpg",
+   "list": "train",
+   "label": 57,
+   "index_in_released_list": 1725,
+   "sha256": "96c64ec1d30fa7071f3809feea6caadd89b941ea5cbcde7133af4c89e27583a4",
+   "reason": "duplicate image content; canonical first training/query row retained"
+  }
+ ],
+ "cars": [
+  {
+   "file": "102598.jpg",
+   "list": "train",
+   "label": 1,
+   "index_in_released_list": 46,
+   "sha256": "0424a2a08cdee0a7aab22a64d6d318449ea54f88cda3f7a4d7cba26aa2a9bd41",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "107765.jpg",
+   "list": "train",
+   "label": 1,
+   "index_in_released_list": 60,
+   "sha256": "4bf3fb69436a107b0847feaee8673fa31339644ef255a261fd277bcc3012e5b5",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "308130.jpg",
+   "list": "train",
+   "label": 3,
+   "index_in_released_list": 129,
+   "sha256": "80db14e78d0be2327f8ed0d9afca1630fb63d865008ecdbf6b5ac0bf71e0a57f",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "306713.jpg",
+   "list": "train",
+   "label": 3,
+   "index_in_released_list": 133,
+   "sha256": "d8b0908b233cfed54aedcc0a7bf52c70f027df74e7d389c86de1140dcac5bb5b",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "502176.jpg",
+   "list": "train",
+   "label": 5,
+   "index_in_released_list": 212,
+   "sha256": "a700e11da1d85b168b5d51371d89dc047838002eeccd0106fac4d9dea28bd691",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "504639.jpg",
+   "list": "train",
+   "label": 5,
+   "index_in_released_list": 221,
+   "sha256": "7f94fac4b9522593550e2b839f4bba7c09d97288eea04fba98c07476a1353d29",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "5104250.jpg",
+   "list": "train",
+   "label": 5,
+   "index_in_released_list": 235,
+   "sha256": "349bc25f572da4451f8bc3386722028d98d36b0c271b90b19d85ed7f1da07dad",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "14106693.jpg",
+   "list": "train",
+   "label": 14,
+   "index_in_released_list": 575,
+   "sha256": "772d5781126469cfdf8e4c906de413404af121445a85e7abdc8910156847b3f5",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "40104160.jpg",
+   "list": "train",
+   "label": 40,
+   "index_in_released_list": 1620,
+   "sha256": "6a81f542b6daf325eeb2e629318142d7e9a29b74a78fc1ff4556bab52201585f",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "4007381.jpg",
+   "list": "train",
+   "label": 40,
+   "index_in_released_list": 1622,
+   "sha256": "096d65f47f28c31b8d789467961ab8f445782dc3bc5cc2d1454c807139185a31",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "4007371.jpg",
+   "list": "train",
+   "label": 40,
+   "index_in_released_list": 1629,
+   "sha256": "5a5d60fc3996b26886af9b15795365982bd15b6b6b794f1a0857f78cb9104297",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "42105725.jpg",
+   "list": "train",
+   "label": 42,
+   "index_in_released_list": 1697,
+   "sha256": "a45f0f5f7b801e284a2b7085292465262211d0f66b67ac6779b23de4baf7c492",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "4207152.jpg",
+   "list": "train",
+   "label": 42,
+   "index_in_released_list": 1706,
+   "sha256": "668afb0268e335ffe44ecbdd9795d97be3d11ced03eee1cf179358855e730d5e",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "42106765.jpg",
+   "list": "train",
+   "label": 42,
+   "index_in_released_list": 1712,
+   "sha256": "104cafff6923328be03439faac36cc144cb3d77180761a1b796c8905367bdabe",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "48104813.jpg",
+   "list": "train",
+   "label": 48,
+   "index_in_released_list": 1924,
+   "sha256": "668afb0268e335ffe44ecbdd9795d97be3d11ced03eee1cf179358855e730d5e",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "4800114.jpg",
+   "list": "train",
+   "label": 48,
+   "index_in_released_list": 1930,
+   "sha256": "a8407799489664b778971a29a8d9b94fac19b76e6e10b5dec4065a32af33db86",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "4802268.jpg",
+   "list": "train",
+   "label": 48,
+   "index_in_released_list": 1939,
+   "sha256": "a45f0f5f7b801e284a2b7085292465262211d0f66b67ac6779b23de4baf7c492",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "48103745.jpg",
+   "list": "train",
+   "label": 48,
+   "index_in_released_list": 1947,
+   "sha256": "104cafff6923328be03439faac36cc144cb3d77180761a1b796c8905367bdabe",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "5104676.jpg",
+   "list": "train",
+   "label": 51,
+   "index_in_released_list": 2048,
+   "sha256": "339b833cc1c5791d3e0f14304965a89fd32021183f2dffc06fed192b17c6c6b8",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "8506153.jpg",
+   "list": "train",
+   "label": 85,
+   "index_in_released_list": 3430,
+   "sha256": "fbc281c598f0f9f463e6f02c6b3242154a303d95e7697324d34976229a92582e",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "8702456.jpg",
+   "list": "train",
+   "label": 87,
+   "index_in_released_list": 3507,
+   "sha256": "0424a2a08cdee0a7aab22a64d6d318449ea54f88cda3f7a4d7cba26aa2a9bd41",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "9207019.jpg",
+   "list": "train",
+   "label": 92,
+   "index_in_released_list": 3710,
+   "sha256": "711cc421b06a70f1092c238545e0772cabe1ef8df3f8e63cc20a34cbb56b0094",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "98102854.jpg",
+   "list": "train",
+   "label": 98,
+   "index_in_released_list": 3949,
+   "sha256": "41c9c2b6341a3972232037ae363653627ba017bcf1293c37c7b8b245b6294e45",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "12903516.jpg",
+   "list": "train",
+   "label": 129,
+   "index_in_released_list": 4356,
+   "sha256": "998395fb0bcb24ba6ef5fb5e9e8fd509f46b5364eae050b66fa5346feab88536",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "1101236.jpg",
+   "list": "test",
+   "label": 1,
+   "index_in_released_list": 73,
+   "sha256": "61102a025c5a838f3f9890d3e4852c8804c2e68012555afed11eb4539905da47",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "5107491.jpg",
+   "list": "test",
+   "label": 5,
+   "index_in_released_list": 241,
+   "sha256": "a3354550515e68bbca5926125b39d793862ad1b6353a8978b2c67b14e328c1ff",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "3105994.jpg",
+   "list": "test",
+   "label": 31,
+   "index_in_released_list": 1336,
+   "sha256": "6b4133ff414d3459ed7bc9bf56f933cc67ddf19259bdb34b2bdf5b5ae6d014e1",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "3904223.jpg",
+   "list": "test",
+   "label": 39,
+   "index_in_released_list": 1638,
+   "sha256": "fbc281c598f0f9f463e6f02c6b3242154a303d95e7697324d34976229a92582e",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "40101389.jpg",
+   "list": "test",
+   "label": 40,
+   "index_in_released_list": 1705,
+   "sha256": "bb0d62b80a691e6dc400df0f3160c3253f706065faecefa1671dbe000bcf14c1",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "4002668.jpg",
+   "list": "test",
+   "label": 40,
+   "index_in_released_list": 1707,
+   "sha256": "6569862f73070353ee3514f1953bc58c2eb4eaeb32ca4c9bb228e2beebe627b8",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "4001969.jpg",
+   "list": "test",
+   "label": 40,
+   "index_in_released_list": 1710,
+   "sha256": "97998a382038b8cab4703169959873c426865412f322828f66cff1cd16dc866d",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "41105250.jpg",
+   "list": "test",
+   "label": 41,
+   "index_in_released_list": 1742,
+   "sha256": "4766b7816121a0f2138e8b621d266c89322d9f748443bdd23abf2e5fc3bc733f",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "42107699.jpg",
+   "list": "test",
+   "label": 42,
+   "index_in_released_list": 1770,
+   "sha256": "a8407799489664b778971a29a8d9b94fac19b76e6e10b5dec4065a32af33db86",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "4205614.jpg",
+   "list": "test",
+   "label": 42,
+   "index_in_released_list": 1772,
+   "sha256": "e6c74d72d031edb5e4517b3abdd687904a77e835304f3614f90991b00d6d64a5",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "4805334.jpg",
+   "list": "test",
+   "label": 48,
+   "index_in_released_list": 2022,
+   "sha256": "e6c74d72d031edb5e4517b3abdd687904a77e835304f3614f90991b00d6d64a5",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "8104922.jpg",
+   "list": "test",
+   "label": 81,
+   "index_in_released_list": 3435,
+   "sha256": "6b4133ff414d3459ed7bc9bf56f933cc67ddf19259bdb34b2bdf5b5ae6d014e1",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "9200595.jpg",
+   "list": "test",
+   "label": 92,
+   "index_in_released_list": 3901,
+   "sha256": "998395fb0bcb24ba6ef5fb5e9e8fd509f46b5364eae050b66fa5346feab88536",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "10602045.jpg",
+   "list": "test",
+   "label": 106,
+   "index_in_released_list": 4528,
+   "sha256": "5f44a39ddef3b0ed3e2af0ff6990dd03712339ce2bc0d8c5172610f754f03ae2",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "10601321.jpg",
+   "list": "test",
+   "label": 106,
+   "index_in_released_list": 4568,
+   "sha256": "9f56d5785a7c429f7a869be5c4de9d410655d567019cda7a9777feb8ccafc3cc",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "106106881.jpg",
+   "list": "test",
+   "label": 106,
+   "index_in_released_list": 4569,
+   "sha256": "24e3495d88c2653c67cf9a538cd454838c2df981b0af40dacdc12f7081bf4581",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "122102449.jpg",
+   "list": "test",
+   "label": 122,
+   "index_in_released_list": 5763,
+   "sha256": "2df7954c11b75df78a7d73b2fcd6b082859e83944ae302c5c317666851122463",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "12200050.jpg",
+   "list": "test",
+   "label": 122,
+   "index_in_released_list": 5825,
+   "sha256": "031a85e73c86b20e160da16bfef8bd84512b95d7c89482863d1fe045c2960161",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "12402967.jpg",
+   "list": "test",
+   "label": 124,
+   "index_in_released_list": 5955,
+   "sha256": "2df7954c11b75df78a7d73b2fcd6b082859e83944ae302c5c317666851122463",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "124101723.jpg",
+   "list": "test",
+   "label": 124,
+   "index_in_released_list": 5963,
+   "sha256": "41c9c2b6341a3972232037ae363653627ba017bcf1293c37c7b8b245b6294e45",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "12403436.jpg",
+   "list": "test",
+   "label": 124,
+   "index_in_released_list": 5986,
+   "sha256": "031a85e73c86b20e160da16bfef8bd84512b95d7c89482863d1fe045c2960161",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "129105059.jpg",
+   "list": "test",
+   "label": 129,
+   "index_in_released_list": 6287,
+   "sha256": "711cc421b06a70f1092c238545e0772cabe1ef8df3f8e63cc20a34cbb56b0094",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "131105844.jpg",
+   "list": "test",
+   "label": 131,
+   "index_in_released_list": 6436,
+   "sha256": "61102a025c5a838f3f9890d3e4852c8804c2e68012555afed11eb4539905da47",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "134104006.jpg",
+   "list": "test",
+   "label": 134,
+   "index_in_released_list": 6666,
+   "sha256": "a700e11da1d85b168b5d51371d89dc047838002eeccd0106fac4d9dea28bd691",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "134107681.jpg",
+   "list": "test",
+   "label": 134,
+   "index_in_released_list": 6669,
+   "sha256": "7f94fac4b9522593550e2b839f4bba7c09d97288eea04fba98c07476a1353d29",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "134103331.jpg",
+   "list": "test",
+   "label": 134,
+   "index_in_released_list": 6690,
+   "sha256": "a3354550515e68bbca5926125b39d793862ad1b6353a8978b2c67b14e328c1ff",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "13407535.jpg",
+   "list": "test",
+   "label": 134,
+   "index_in_released_list": 6710,
+   "sha256": "349bc25f572da4451f8bc3386722028d98d36b0c271b90b19d85ed7f1da07dad",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "13800862.jpg",
+   "list": "test",
+   "label": 138,
+   "index_in_released_list": 6994,
+   "sha256": "f101f62e6c0505b4ef10664178cb2cbb1a08bf66f9ae52082f92a9e10a9043a7",
+   "reason": "duplicate image content; canonical first training/query row retained"
+  },
+  {
+   "file": "138107703.jpg",
+   "list": "test",
+   "label": 138,
+   "index_in_released_list": 7079,
+   "sha256": "cd0cdc85398121f85dd52db08d956ceca5486d96bc3125240effbdc9df1151a6",
+   "reason": "duplicate image content; canonical first training/query row retained"
+  },
+  {
+   "file": "143104340.jpg",
+   "list": "test",
+   "label": 143,
+   "index_in_released_list": 7441,
+   "sha256": "14f69d5bf207d3c9be70fa41bb8a32edaeb770a5aeca33d9d428773cb7fa6927",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "147106136.jpg",
+   "list": "test",
+   "label": 147,
+   "index_in_released_list": 7740,
+   "sha256": "8189bd1999f4771d9102a4ad74e81628508692c07c5251533335764152e603de",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "150100288.jpg",
+   "list": "test",
+   "label": 150,
+   "index_in_released_list": 7980,
+   "sha256": "8189bd1999f4771d9102a4ad74e81628508692c07c5251533335764152e603de",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "157102880.jpg",
+   "list": "test",
+   "label": 157,
+   "index_in_released_list": 8466,
+   "sha256": "97998a382038b8cab4703169959873c426865412f322828f66cff1cd16dc866d",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "157107365.jpg",
+   "list": "test",
+   "label": 157,
+   "index_in_released_list": 8470,
+   "sha256": "5a5d60fc3996b26886af9b15795365982bd15b6b6b794f1a0857f78cb9104297",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "157105831.jpg",
+   "list": "test",
+   "label": 157,
+   "index_in_released_list": 8494,
+   "sha256": "6569862f73070353ee3514f1953bc58c2eb4eaeb32ca4c9bb228e2beebe627b8",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "15706353.jpg",
+   "list": "test",
+   "label": 157,
+   "index_in_released_list": 8495,
+   "sha256": "096d65f47f28c31b8d789467961ab8f445782dc3bc5cc2d1454c807139185a31",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "157105063.jpg",
+   "list": "test",
+   "label": 157,
+   "index_in_released_list": 8498,
+   "sha256": "bb0d62b80a691e6dc400df0f3160c3253f706065faecefa1671dbe000bcf14c1",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "15700115.jpg",
+   "list": "test",
+   "label": 157,
+   "index_in_released_list": 8530,
+   "sha256": "6a81f542b6daf325eeb2e629318142d7e9a29b74a78fc1ff4556bab52201585f",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "15904892.jpg",
+   "list": "test",
+   "label": 159,
+   "index_in_released_list": 8639,
+   "sha256": "16d61570ea4e64ac667896827276c531365c815d2b10ac565a5325b976d8a575",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "15906839.jpg",
+   "list": "test",
+   "label": 159,
+   "index_in_released_list": 8663,
+   "sha256": "af0f70795dd2c6e2f7f7203e3fb1f86893788c0bbccea69ada82a15c6895f5bd",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "16102641.jpg",
+   "list": "test",
+   "label": 161,
+   "index_in_released_list": 8789,
+   "sha256": "4bf3fb69436a107b0847feaee8673fa31339644ef255a261fd277bcc3012e5b5",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "161106781.jpg",
+   "list": "test",
+   "label": 161,
+   "index_in_released_list": 8821,
+   "sha256": "339b833cc1c5791d3e0f14304965a89fd32021183f2dffc06fed192b17c6c6b8",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "17303416.jpg",
+   "list": "test",
+   "label": 173,
+   "index_in_released_list": 9685,
+   "sha256": "24e3495d88c2653c67cf9a538cd454838c2df981b0af40dacdc12f7081bf4581",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "17304665.jpg",
+   "list": "test",
+   "label": 173,
+   "index_in_released_list": 9692,
+   "sha256": "5f44a39ddef3b0ed3e2af0ff6990dd03712339ce2bc0d8c5172610f754f03ae2",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "173104507.jpg",
+   "list": "test",
+   "label": 173,
+   "index_in_released_list": 9714,
+   "sha256": "9f56d5785a7c429f7a869be5c4de9d410655d567019cda7a9777feb8ccafc3cc",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "17500151.jpg",
+   "list": "test",
+   "label": 175,
+   "index_in_released_list": 9870,
+   "sha256": "16d61570ea4e64ac667896827276c531365c815d2b10ac565a5325b976d8a575",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "17502843.jpg",
+   "list": "test",
+   "label": 175,
+   "index_in_released_list": 9901,
+   "sha256": "af0f70795dd2c6e2f7f7203e3fb1f86893788c0bbccea69ada82a15c6895f5bd",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "17603371.jpg",
+   "list": "test",
+   "label": 176,
+   "index_in_released_list": 9981,
+   "sha256": "4766b7816121a0f2138e8b621d266c89322d9f748443bdd23abf2e5fc3bc733f",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "177107855.jpg",
+   "list": "test",
+   "label": 177,
+   "index_in_released_list": 9993,
+   "sha256": "80db14e78d0be2327f8ed0d9afca1630fb63d865008ecdbf6b5ac0bf71e0a57f",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "17704250.jpg",
+   "list": "test",
+   "label": 177,
+   "index_in_released_list": 10000,
+   "sha256": "d8b0908b233cfed54aedcc0a7bf52c70f027df74e7d389c86de1140dcac5bb5b",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "190106530.jpg",
+   "list": "test",
+   "label": 190,
+   "index_in_released_list": 11055,
+   "sha256": "14f69d5bf207d3c9be70fa41bb8a32edaeb770a5aeca33d9d428773cb7fa6927",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "19307743.jpg",
+   "list": "test",
+   "label": 193,
+   "index_in_released_list": 11312,
+   "sha256": "772d5781126469cfdf8e4c906de413404af121445a85e7abdc8910156847b3f5",
+   "reason": "conflicting semantic labels for identical image content"
+  }
+ ],
+ "dogs": [
+  {
+   "file": "n02105056_2194.jpg",
+   "list": "train",
+   "label": 3,
+   "index_in_released_list": 320,
+   "sha256": "daf9e0aef36e233fc7f9ad614604b53687acc02cb4f4218dccbf0d404df578b0",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02105056_5700.jpg",
+   "list": "train",
+   "label": 3,
+   "index_in_released_list": 340,
+   "sha256": "27a4cff8de32476e0d98fe07d50d67fa277487631f86f53712bfb449cefa2dc6",
+   "reason": "duplicate image content; canonical first training/query row retained"
+  },
+  {
+   "file": "n02090379_4667.jpg",
+   "list": "train",
+   "label": 4,
+   "index_in_released_list": 436,
+   "sha256": "3dd73147579c69d99aad7333eb1e504d65f21cee48143b7b31c340c11b8d29af",
+   "reason": "duplicate image content; canonical first training/query row retained"
+  },
+  {
+   "file": "n02090379_3300.jpg",
+   "list": "train",
+   "label": 4,
+   "index_in_released_list": 497,
+   "sha256": "235e5f9512f1f316632f269298513e41a973dac4079f128a16936841bfac96ef",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02102040_639.jpg",
+   "list": "train",
+   "label": 6,
+   "index_in_released_list": 639,
+   "sha256": "e5624227c4cb1eda9d0f08cd79f089ebc2ae6af1094b0562ca6a48a020617ea7",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02112706_1379.jpg",
+   "list": "train",
+   "label": 9,
+   "index_in_released_list": 959,
+   "sha256": "94ef1800db2838786777133dba31909a31ce8a3ae4d5d3312a79da18ba6c120d",
+   "reason": "duplicate image content; canonical first training/query row retained"
+  },
+  {
+   "file": "n02112706_866.jpg",
+   "list": "train",
+   "label": 9,
+   "index_in_released_list": 962,
+   "sha256": "03c0ee9069682a1941bd935c8ab31552a98b852bdcb4106db9bd95e2cd1b41ef",
+   "reason": "duplicate image content; canonical first training/query row retained"
+  },
+  {
+   "file": "n02112706_2074.jpg",
+   "list": "train",
+   "label": 9,
+   "index_in_released_list": 963,
+   "sha256": "ca475a28761dc20faf816b530ea1d4a72c86e774bb26100841bd574d1f83e50a",
+   "reason": "duplicate image content; canonical first training/query row retained"
+  },
+  {
+   "file": "n02112706_2161.jpg",
+   "list": "train",
+   "label": 9,
+   "index_in_released_list": 975,
+   "sha256": "d34fc12e1a3e607c7c63e5b70442fd84a197d55c76949261206517a57b7e2d58",
+   "reason": "duplicate image content; canonical first training/query row retained"
+  },
+  {
+   "file": "n02112706_539.jpg",
+   "list": "train",
+   "label": 9,
+   "index_in_released_list": 984,
+   "sha256": "f70ab11b957670fbad6b9b4b72df9daee95842e49714cad4b0336c61f313cba3",
+   "reason": "duplicate image content; canonical first training/query row retained"
+  },
+  {
+   "file": "n02112706_2550.jpg",
+   "list": "train",
+   "label": 9,
+   "index_in_released_list": 993,
+   "sha256": "95c880fb565ecb30228adec091d46a0ba80a31da9c908dd447df7eb2b6e4bbbb",
+   "reason": "duplicate image content; canonical first training/query row retained"
+  },
+  {
+   "file": "n02115641_2440.jpg",
+   "list": "train",
+   "label": 10,
+   "index_in_released_list": 1055,
+   "sha256": "53fe4902982882d9a4485666787ff8424a45a42d4d1e09b34fb2cd09013f082d",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02088632_4584.jpg",
+   "list": "train",
+   "label": 12,
+   "index_in_released_list": 1269,
+   "sha256": "7ab473dba8dbd84a4481f745b6261cb1b692564beb7c627d2ace469df5ba652c",
+   "reason": "duplicate image content; canonical first training/query row retained"
+  },
+  {
+   "file": "n02088632_982.jpg",
+   "list": "train",
+   "label": 12,
+   "index_in_released_list": 1271,
+   "sha256": "a68ced39a803159417bc2cda3c15a304738ebda101fd08b7e6ee6edfcfce9b37",
+   "reason": "duplicate image content; canonical first training/query row retained"
+  },
+  {
+   "file": "n02097209_585.jpg",
+   "list": "train",
+   "label": 16,
+   "index_in_released_list": 1658,
+   "sha256": "34b725619d440b1738500d08b9830c4ac38ec478c23b2bcd7944fda7b6d763e7",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02097209_583.jpg",
+   "list": "train",
+   "label": 16,
+   "index_in_released_list": 1671,
+   "sha256": "f3b9fb979ae5abf7b384e59286966ee76fb19fbf132911529ee85edf66c4c695",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02093428_1378.jpg",
+   "list": "train",
+   "label": 17,
+   "index_in_released_list": 1721,
+   "sha256": "bf32fb3158de077ada30e0873ff2aa783168b1741fe059c20c1f76c6f1131e4e",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02093428_8454.jpg",
+   "list": "train",
+   "label": 17,
+   "index_in_released_list": 1744,
+   "sha256": "a29c9b3fcd839d1aaccf05cc273b0366a077a2a0a5133c7d2e258639fae1d21e",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02097298_2083.jpg",
+   "list": "train",
+   "label": 19,
+   "index_in_released_list": 1954,
+   "sha256": "0748075871605ec08fb74b46b3848a0db5b5f4d67553b4a031be534f018896b6",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02105162_6449.jpg",
+   "list": "train",
+   "label": 22,
+   "index_in_released_list": 2281,
+   "sha256": "87a9c6894b6f3795012d53037db6f577cb777c3478b87bb7197e96dd47790ac6",
+   "reason": "duplicate image content; canonical first training/query row retained"
+  },
+  {
+   "file": "n02115913_3270.jpg",
+   "list": "train",
+   "label": 26,
+   "index_in_released_list": 2607,
+   "sha256": "11db869a2dca142f30133f60c847e44448f57e061ae4d939d959a9d624717976",
+   "reason": "duplicate image content; canonical first training/query row retained"
+  },
+  {
+   "file": "n02115913_1142.jpg",
+   "list": "train",
+   "label": 26,
+   "index_in_released_list": 2628,
+   "sha256": "af5c6bd817835855b140c015bbfe08536ea3f799307c6b90b928b8ccbd8f6ebf",
+   "reason": "duplicate image content; canonical first training/query row retained"
+  },
+  {
+   "file": "n02115913_4032.jpg",
+   "list": "train",
+   "label": 26,
+   "index_in_released_list": 2658,
+   "sha256": "73cde1d721133ad40df768d6657b4685bbd320361be1abcf12fd683003de87f9",
+   "reason": "duplicate image content; canonical first training/query row retained"
+  },
+  {
+   "file": "n02115913_739.jpg",
+   "list": "train",
+   "label": 26,
+   "index_in_released_list": 2671,
+   "sha256": "53fe4902982882d9a4485666787ff8424a45a42d4d1e09b34fb2cd09013f082d",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02115913_4117.jpg",
+   "list": "train",
+   "label": 26,
+   "index_in_released_list": 2691,
+   "sha256": "7530bd56bc62b2c678849a942ed91b07cca7db36976a505216ceb7a98c60fc62",
+   "reason": "duplicate image content; canonical first training/query row retained"
+  },
+  {
+   "file": "n02115913_750.jpg",
+   "list": "train",
+   "label": 26,
+   "index_in_released_list": 2692,
+   "sha256": "23e811db6cccecbaf38329bbdd35126106bb603217f67b54466763c0a609f1b2",
+   "reason": "duplicate image content; canonical first training/query row retained"
+  },
+  {
+   "file": "n02086240_3921.jpg",
+   "list": "train",
+   "label": 32,
+   "index_in_released_list": 3265,
+   "sha256": "7432a9788fa074cb3b0508476728dbc922aab314b02cc3394026da09c394f0f6",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02113624_2244.jpg",
+   "list": "train",
+   "label": 37,
+   "index_in_released_list": 3738,
+   "sha256": "4ec19cfd409f528489b0955f7223ee40040fc7f54a480e064375963fc4aa7d7e",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02094114_1020.jpg",
+   "list": "train",
+   "label": 38,
+   "index_in_released_list": 3845,
+   "sha256": "00c7c1c44422099f8f419e85e26fd1e70d57b07141c31f686263db29046f2564",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02109961_2317.jpg",
+   "list": "train",
+   "label": 39,
+   "index_in_released_list": 3942,
+   "sha256": "f321780c1756e26b88b0f85f27d8fb2cc5c01c8235686d0eb861eb6f67b846fa",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02088466_7015.jpg",
+   "list": "train",
+   "label": 43,
+   "index_in_released_list": 4357,
+   "sha256": "032c068b2c012536dcb54b33541f6d62ecde03287da113d0991cbe544804b0bf",
+   "reason": "duplicate image content; canonical first training/query row retained"
+  },
+  {
+   "file": "n02088466_7462.jpg",
+   "list": "train",
+   "label": 43,
+   "index_in_released_list": 4388,
+   "sha256": "235e5f9512f1f316632f269298513e41a973dac4079f128a16936841bfac96ef",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02092002_5504.jpg",
+   "list": "train",
+   "label": 48,
+   "index_in_released_list": 4891,
+   "sha256": "4f0785d8ac1741423dbb3350f343019d3e4a8d7038301435db30fdfffcec93ad",
+   "reason": "duplicate image content; canonical first training/query row retained"
+  },
+  {
+   "file": "n02086910_103.jpg",
+   "list": "train",
+   "label": 54,
+   "index_in_released_list": 5490,
+   "sha256": "3093468ac001b404c6ade91963e774076af96b83c848cd2d87a7a1a1365628b4",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02097130_857.jpg",
+   "list": "train",
+   "label": 57,
+   "index_in_released_list": 5797,
+   "sha256": "34b725619d440b1738500d08b9830c4ac38ec478c23b2bcd7944fda7b6d763e7",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02094258_880.jpg",
+   "list": "train",
+   "label": 59,
+   "index_in_released_list": 5951,
+   "sha256": "00c7c1c44422099f8f419e85e26fd1e70d57b07141c31f686263db29046f2564",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02094258_1408.jpg",
+   "list": "train",
+   "label": 59,
+   "index_in_released_list": 5979,
+   "sha256": "66df9b69baeadcc35c2f7ac6936e03a0a652c96d3c597b8e167810354dcee364",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02093647_518.jpg",
+   "list": "train",
+   "label": 61,
+   "index_in_released_list": 6125,
+   "sha256": "337a5eb722f8e61e3bcccc0fb3640138e4cdcc493b24316dfa3d6d06990689a8",
+   "reason": "duplicate image content; canonical first training/query row retained"
+  },
+  {
+   "file": "n02107908_47.jpg",
+   "list": "train",
+   "label": 64,
+   "index_in_released_list": 6434,
+   "sha256": "dd55069f26776977a31bd540612398dc3eb48a6bf49269ce845b1581a0b31cb0",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02089867_3177.jpg",
+   "list": "train",
+   "label": 65,
+   "index_in_released_list": 6590,
+   "sha256": "20e96a9ecd8f3afa1065f16eee727b3e2a76896dcaf6b0827303ab8cbc7bc26a",
+   "reason": "duplicate image content; canonical first training/query row retained"
+  },
+  {
+   "file": "n02107683_5397.jpg",
+   "list": "train",
+   "label": 72,
+   "index_in_released_list": 7211,
+   "sha256": "1f4a139a19698ca5840cee55105c1fc5d67914c38af8e28fae19af7c5f7cb9d0",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02107683_71.jpg",
+   "list": "train",
+   "label": 72,
+   "index_in_released_list": 7275,
+   "sha256": "dd55069f26776977a31bd540612398dc3eb48a6bf49269ce845b1581a0b31cb0",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02091134_16337.jpg",
+   "list": "train",
+   "label": 74,
+   "index_in_released_list": 7487,
+   "sha256": "574ac0e662d1e6dc922099162eb40f926fd21bd4610c6a17ad71c5bf67af8c3b",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02106030_15829.jpg",
+   "list": "train",
+   "label": 115,
+   "index_in_released_list": 8177,
+   "sha256": "b2d9a954b1e9299402924ea5a386d630a892c2ee8bf0fe63ca8e2023f085b536",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02095570_3101.jpg",
+   "list": "test",
+   "label": 2,
+   "index_in_released_list": 175,
+   "sha256": "dc3bbbfcf4976529622210b101145d39699990be6f191911bb4634068240df85",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02095570_5404.jpg",
+   "list": "test",
+   "label": 2,
+   "index_in_released_list": 196,
+   "sha256": "2718bd60701a99d7028753da954e1fc86839646936faf3f4fcf5f299d14d6a7a",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02095570_6443.jpg",
+   "list": "test",
+   "label": 2,
+   "index_in_released_list": 222,
+   "sha256": "861db0095a380e6cdba5230de930bb0cae642ff58a06c38346b840d02c15a394",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02095570_1575.jpg",
+   "list": "test",
+   "label": 2,
+   "index_in_released_list": 238,
+   "sha256": "96dec2ea80fd32040347d1079fba5103e5f3cffe4ce61d30a7e58e22df973640",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02112706_2070.jpg",
+   "list": "test",
+   "label": 9,
+   "index_in_released_list": 674,
+   "sha256": "237350f7912995cedb3fabc5118e06f2243f2f619c3212460bd0149db8dc37b2",
+   "reason": "duplicate image content; canonical first training/query row retained"
+  },
+  {
+   "file": "n02088632_4360.jpg",
+   "list": "test",
+   "label": 12,
+   "index_in_released_list": 824,
+   "sha256": "ada42a2fa9fa8eb4b7a92b13ac8a7d20ad824a639a33efb68778ffe466d7ffa9",
+   "reason": "duplicate image content; canonical first training/query row retained"
+  },
+  {
+   "file": "n02108000_331.jpg",
+   "list": "test",
+   "label": 15,
+   "index_in_released_list": 997,
+   "sha256": "54f029becedc8428fbc134b986b192a792f2a240fff7b7a696e7e8f1d5bf2f21",
+   "reason": "duplicate image content; canonical first training/query row retained"
+  },
+  {
+   "file": "n02093428_5635.jpg",
+   "list": "test",
+   "label": 17,
+   "index_in_released_list": 1152,
+   "sha256": "a9abeea1d94ba152f7557451d1684880d04ee42bc0949f8218d73220c7f88f2b",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02113799_254.jpg",
+   "list": "test",
+   "label": 25,
+   "index_in_released_list": 1677,
+   "sha256": "3a34b5886f54555b089ebe6767b13057439f650c575a7b81eaf660bef48bea92",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02109525_7982.jpg",
+   "list": "test",
+   "label": 36,
+   "index_in_released_list": 2565,
+   "sha256": "37b9356fb6bd67374f2479de2e808712359408a8040e6cc4b14fe56e7c27abdd",
+   "reason": "duplicate image content; canonical first training/query row retained"
+  },
+  {
+   "file": "n02113624_2258.jpg",
+   "list": "test",
+   "label": 37,
+   "index_in_released_list": 2619,
+   "sha256": "2c887d1145dab71e686e43b62be65810c4f11a5c6e8b59a67bf25338e64fa208",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02113624_1804.jpg",
+   "list": "test",
+   "label": 37,
+   "index_in_released_list": 2641,
+   "sha256": "70a70d58e2d5ec96a90b55a0b034d38a484728487571f463177ff327b8db87af",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02094114_1696.jpg",
+   "list": "test",
+   "label": 38,
+   "index_in_released_list": 2691,
+   "sha256": "66df9b69baeadcc35c2f7ac6936e03a0a652c96d3c597b8e167810354dcee364",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02109961_5924.jpg",
+   "list": "test",
+   "label": 39,
+   "index_in_released_list": 2771,
+   "sha256": "98da7d3227ddf4fe0f640983b72dc8df896f027eb4165e72a6274d5f847e480f",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02102177_1999.jpg",
+   "list": "test",
+   "label": 42,
+   "index_in_released_list": 2938,
+   "sha256": "a848d93ea666a4cd6b219f1e3ec70aff68763adcec4fdb646a42733b40df333e",
+   "reason": "duplicate image content; canonical first training/query row retained"
+  },
+  {
+   "file": "n02105251_7647.jpg",
+   "list": "test",
+   "label": 44,
+   "index_in_released_list": 3076,
+   "sha256": "574ac0e662d1e6dc922099162eb40f926fd21bd4610c6a17ad71c5bf67af8c3b",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02102480_2041.jpg",
+   "list": "test",
+   "label": 45,
+   "index_in_released_list": 3149,
+   "sha256": "74abe07bbb099928c54c6afd4f6f24a58e82125c6280e6a978f6056b1e8497c2",
+   "reason": "duplicate image content; canonical first training/query row retained"
+  },
+  {
+   "file": "n02113186_11400.jpg",
+   "list": "test",
+   "label": 47,
+   "index_in_released_list": 3258,
+   "sha256": "be2f6ae4e654e1aebb2a561030ccecbd1bd74bb98075a1ed6f98c4888eb93c49",
+   "reason": "duplicate image content; canonical first training/query row retained"
+  },
+  {
+   "file": "n02092002_2448.jpg",
+   "list": "test",
+   "label": 48,
+   "index_in_released_list": 3354,
+   "sha256": "f3da2120773a6ccfc641464e0fcd1a66c97aca79e2e77241ad74be339a3539c9",
+   "reason": "duplicate image content; canonical first training/query row retained"
+  },
+  {
+   "file": "n02092002_4745.jpg",
+   "list": "test",
+   "label": 48,
+   "index_in_released_list": 3377,
+   "sha256": "7cadd9f1a254d1fc8866a9f1676b32612b0604b3aa56f988a1eaa1bdfecd5c06",
+   "reason": "duplicate image content; canonical first training/query row retained"
+  },
+  {
+   "file": "n02097130_4193.jpg",
+   "list": "test",
+   "label": 57,
+   "index_in_released_list": 4056,
+   "sha256": "4de3bc5d23d24c77e78512a4e650b07bc102823c8f80570106e136b2d6855f13",
+   "reason": "duplicate image content; canonical first training/query row retained"
+  },
+  {
+   "file": "n02093647_3277.jpg",
+   "list": "test",
+   "label": 61,
+   "index_in_released_list": 4364,
+   "sha256": "7663a183c9d0add0a6d9e401cb4e3c1f222851b3cdfde07a44547c65d4ed69d1",
+   "reason": "duplicate image content; canonical first training/query row retained"
+  },
+  {
+   "file": "n02093647_2626.jpg",
+   "list": "test",
+   "label": 61,
+   "index_in_released_list": 4379,
+   "sha256": "8e68ed0282527c0f336e8e0b7611832174fe52bea384f4e056041d40f381fd7e",
+   "reason": "duplicate image content; canonical first training/query row retained"
+  },
+  {
+   "file": "n02102973_1615.jpg",
+   "list": "test",
+   "label": 63,
+   "index_in_released_list": 4513,
+   "sha256": "c4372c8294e47978ff574a6b85b2bef89fd2fddc841205cac8f03789fbaa59e3",
+   "reason": "duplicate image content; canonical first training/query row retained"
+  },
+  {
+   "file": "n02102973_4469.jpg",
+   "list": "test",
+   "label": 63,
+   "index_in_released_list": 4549,
+   "sha256": "3a6a24501d033e6469f8c57675f80e36005e95956a47e482a293021559a3368a",
+   "reason": "duplicate image content; canonical first training/query row retained"
+  },
+  {
+   "file": "n02107908_3531.jpg",
+   "list": "test",
+   "label": 64,
+   "index_in_released_list": 4587,
+   "sha256": "1f4a139a19698ca5840cee55105c1fc5d67914c38af8e28fae19af7c5f7cb9d0",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02110185_1614.jpg",
+   "list": "test",
+   "label": 75,
+   "index_in_released_list": 5467,
+   "sha256": "f321780c1756e26b88b0f85f27d8fb2cc5c01c8235686d0eb861eb6f67b846fa",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02110185_4115.jpg",
+   "list": "test",
+   "label": 75,
+   "index_in_released_list": 5493,
+   "sha256": "98da7d3227ddf4fe0f640983b72dc8df896f027eb4165e72a6274d5f847e480f",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02097474_4907.jpg",
+   "list": "test",
+   "label": 81,
+   "index_in_released_list": 6085,
+   "sha256": "3180080adc12d4a8460a7b5c2fec0ffa25055604648bc3a0c3b52557d3df3909",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02097474_7300.jpg",
+   "list": "test",
+   "label": 81,
+   "index_in_released_list": 6152,
+   "sha256": "7432a9788fa074cb3b0508476728dbc922aab314b02cc3394026da09c394f0f6",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02093991_114.jpg",
+   "list": "test",
+   "label": 82,
+   "index_in_released_list": 6324,
+   "sha256": "3ef8192520db6f45093fda7d5baebf065e706e64cc88ea52ca2a329013a18992",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02093991_4670.jpg",
+   "list": "test",
+   "label": 82,
+   "index_in_released_list": 6334,
+   "sha256": "8230b53ca2cdb7490f0dbcb3d33382d2315407538fa281dd1b85fe8715c24f9d",
+   "reason": "duplicate image content; canonical first training/query row retained"
+  },
+  {
+   "file": "n02091831_13767.jpg",
+   "list": "test",
+   "label": 83,
+   "index_in_released_list": 6543,
+   "sha256": "4a9b495f13c500f9deea3efb911c86ce1cfeb9a8fc8c14e949400c60d581c27d",
+   "reason": "duplicate image content; canonical first training/query row retained"
+  },
+  {
+   "file": "n02097047_951.jpg",
+   "list": "test",
+   "label": 84,
+   "index_in_released_list": 6629,
+   "sha256": "f3b9fb979ae5abf7b384e59286966ee76fb19fbf132911529ee85edf66c4c695",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02101556_5903.jpg",
+   "list": "test",
+   "label": 86,
+   "index_in_released_list": 6952,
+   "sha256": "f97183aa8d0a6fe62cd14dcec4c13e47573b13bb7b160c1dcbfaecbcf713d3a1",
+   "reason": "duplicate image content; canonical first training/query row retained"
+  },
+  {
+   "file": "n02085782_186.jpg",
+   "list": "test",
+   "label": 87,
+   "index_in_released_list": 7030,
+   "sha256": "011a26e44d3eb347f6526bcca40774cfe9ef086f023f7095138203c6d0425bdc",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02085782_50.jpg",
+   "list": "test",
+   "label": 87,
+   "index_in_released_list": 7043,
+   "sha256": "3093468ac001b404c6ade91963e774076af96b83c848cd2d87a7a1a1365628b4",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02085782_313.jpg",
+   "list": "test",
+   "label": 87,
+   "index_in_released_list": 7093,
+   "sha256": "066f456810f20c79c49f4e13bcf16f5a4c9082da9a8a1ea5673ce66a9079472b",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02085782_381.jpg",
+   "list": "test",
+   "label": 87,
+   "index_in_released_list": 7185,
+   "sha256": "e5624227c4cb1eda9d0f08cd79f089ebc2ae6af1094b0562ca6a48a020617ea7",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02095314_2964.jpg",
+   "list": "test",
+   "label": 88,
+   "index_in_released_list": 7209,
+   "sha256": "2718bd60701a99d7028753da954e1fc86839646936faf3f4fcf5f299d14d6a7a",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02095314_80.jpg",
+   "list": "test",
+   "label": 88,
+   "index_in_released_list": 7213,
+   "sha256": "3ef8192520db6f45093fda7d5baebf065e706e64cc88ea52ca2a329013a18992",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02095314_3509.jpg",
+   "list": "test",
+   "label": 88,
+   "index_in_released_list": 7257,
+   "sha256": "861db0095a380e6cdba5230de930bb0cae642ff58a06c38346b840d02c15a394",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02095314_3227.jpg",
+   "list": "test",
+   "label": 88,
+   "index_in_released_list": 7312,
+   "sha256": "1d14d610601fa85c68eb959042aed27d5cf5b92b2386222814f9ff3c4b087dc0",
+   "reason": "duplicate image content; canonical first training/query row retained"
+  },
+  {
+   "file": "n02095314_2754.jpg",
+   "list": "test",
+   "label": 88,
+   "index_in_released_list": 7344,
+   "sha256": "dc3bbbfcf4976529622210b101145d39699990be6f191911bb4634068240df85",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02086646_280.jpg",
+   "list": "test",
+   "label": 92,
+   "index_in_released_list": 7977,
+   "sha256": "066f456810f20c79c49f4e13bcf16f5a4c9082da9a8a1ea5673ce66a9079472b",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02086646_172.jpg",
+   "list": "test",
+   "label": 92,
+   "index_in_released_list": 7982,
+   "sha256": "011a26e44d3eb347f6526bcca40774cfe9ef086f023f7095138203c6d0425bdc",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02086646_422.jpg",
+   "list": "test",
+   "label": 92,
+   "index_in_released_list": 7998,
+   "sha256": "0a3b98fc9c6775beae8d2e681c9f302dc82a210c4b7ece0f6b181976435f66ed",
+   "reason": "duplicate image content; canonical first training/query row retained"
+  },
+  {
+   "file": "n02106166_346.jpg",
+   "list": "test",
+   "label": 94,
+   "index_in_released_list": 8192,
+   "sha256": "2bc0c6b305823b784079b835e579425c3200f85182e03da5198ed949fda36b8a",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02106166_1031.jpg",
+   "list": "test",
+   "label": 94,
+   "index_in_released_list": 8234,
+   "sha256": "bafccc45fd529ec379d42bbb6b06944620f96d849dcc7826af35e01565738f2d",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02106166_6512.jpg",
+   "list": "test",
+   "label": 94,
+   "index_in_released_list": 8236,
+   "sha256": "b2d9a954b1e9299402924ea5a386d630a892c2ee8bf0fe63ca8e2023f085b536",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02106166_6084.jpg",
+   "list": "test",
+   "label": 94,
+   "index_in_released_list": 8238,
+   "sha256": "60494df0a963da6fc31233c2c123c9c5478f3a87262ae69beb849b6f2f36958a",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02106166_6710.jpg",
+   "list": "test",
+   "label": 94,
+   "index_in_released_list": 8284,
+   "sha256": "06b55353333fb9eb29fb3062fbcc0bbc6b564516ed2c8c66b252ebbe94eb4a76",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02106166_4107.jpg",
+   "list": "test",
+   "label": 94,
+   "index_in_released_list": 8298,
+   "sha256": "0ec9221912a41c737f0ca82704b536e9078c30190d166d7d299a1f4bbc11eaad",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02099429_3513.jpg",
+   "list": "test",
+   "label": 96,
+   "index_in_released_list": 8585,
+   "sha256": "a33254cda7e69e6814162326287ec843d1444b2fc913eb8e88e4a1fa068a1263",
+   "reason": "duplicate image content; canonical first training/query row retained"
+  },
+  {
+   "file": "n02095889_2471.jpg",
+   "list": "test",
+   "label": 98,
+   "index_in_released_list": 8772,
+   "sha256": "7c63c47da0adde7ffa644b658b519b47709bcba55f9393dad9f9621e19e635a5",
+   "reason": "duplicate image content; canonical first training/query row retained"
+  },
+  {
+   "file": "n02095889_1582.jpg",
+   "list": "test",
+   "label": 98,
+   "index_in_released_list": 8827,
+   "sha256": "96dec2ea80fd32040347d1079fba5103e5f3cffe4ce61d30a7e58e22df973640",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02095889_6458.jpg",
+   "list": "test",
+   "label": 98,
+   "index_in_released_list": 8917,
+   "sha256": "be9786e885e0fa725e38908ff2de230d82106332c5573f2ed9f83fc75a9f9b13",
+   "reason": "duplicate image content; canonical first training/query row retained"
+  },
+  {
+   "file": "n02113712_1558.jpg",
+   "list": "test",
+   "label": 102,
+   "index_in_released_list": 9496,
+   "sha256": "2c887d1145dab71e686e43b62be65810c4f11a5c6e8b59a67bf25338e64fa208",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02113712_1252.jpg",
+   "list": "test",
+   "label": 102,
+   "index_in_released_list": 9518,
+   "sha256": "70a70d58e2d5ec96a90b55a0b034d38a484728487571f463177ff327b8db87af",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02113712_230.jpg",
+   "list": "test",
+   "label": 102,
+   "index_in_released_list": 9535,
+   "sha256": "3a34b5886f54555b089ebe6767b13057439f650c575a7b81eaf660bef48bea92",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02113712_1546.jpg",
+   "list": "test",
+   "label": 102,
+   "index_in_released_list": 9567,
+   "sha256": "4ec19cfd409f528489b0955f7223ee40040fc7f54a480e064375963fc4aa7d7e",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02113978_1069.jpg",
+   "list": "test",
+   "label": 104,
+   "index_in_released_list": 9869,
+   "sha256": "37b6b030d1e06d69cb4a84bafc398ee0d3dde898e3bfe86b82ea9d92c5e8e01d",
+   "reason": "duplicate image content; canonical first training/query row retained"
+  },
+  {
+   "file": "n02113978_2141.jpg",
+   "list": "test",
+   "label": 104,
+   "index_in_released_list": 9929,
+   "sha256": "6aaed2c294d1ff9c5031a706dded328bfd32ec2e3e4bb729da5c0c0c8100af92",
+   "reason": "duplicate image content; canonical first training/query row retained"
+  },
+  {
+   "file": "n02113978_2572.jpg",
+   "list": "test",
+   "label": 104,
+   "index_in_released_list": 9939,
+   "sha256": "7961125402b1246b324f726e0ccc717f7c0f71d6bc8418302879ca0377d5698f",
+   "reason": "duplicate image content; canonical first training/query row retained"
+  },
+  {
+   "file": "n02113978_1323.jpg",
+   "list": "test",
+   "label": 104,
+   "index_in_released_list": 9945,
+   "sha256": "0c140af4776b2b7c420e352c8a3bc9591dd2d401e9d3c807b3edecc671495bc6",
+   "reason": "duplicate image content; canonical first training/query row retained"
+  },
+  {
+   "file": "n02113978_3178.jpg",
+   "list": "test",
+   "label": 104,
+   "index_in_released_list": 9998,
+   "sha256": "ed834c120ea44a6636597b287c2d26fda5dbe274ba488c89f70484eb75f9180a",
+   "reason": "duplicate image content; canonical first training/query row retained"
+  },
+  {
+   "file": "n02104365_5740.jpg",
+   "list": "test",
+   "label": 105,
+   "index_in_released_list": 10088,
+   "sha256": "a11eb377733161dfb1d57238e30fc68df7a701c8777bfca0aaee9a7175389178",
+   "reason": "duplicate image content; canonical first training/query row retained"
+  },
+  {
+   "file": "n02104365_5670.jpg",
+   "list": "test",
+   "label": 105,
+   "index_in_released_list": 10103,
+   "sha256": "64eefa6e9694352a96707efeafd79f44d2afdb233b327a0bc4684b8307316ba1",
+   "reason": "duplicate image content; canonical first training/query row retained"
+  },
+  {
+   "file": "n02104365_9552.jpg",
+   "list": "test",
+   "label": 105,
+   "index_in_released_list": 10115,
+   "sha256": "daf9e0aef36e233fc7f9ad614604b53687acc02cb4f4218dccbf0d404df578b0",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02097658_4201.jpg",
+   "list": "test",
+   "label": 107,
+   "index_in_released_list": 10427,
+   "sha256": "f3b87fcfa1b7fbcef4da72f984ee6ee6a5ca07593e157f292013f3a956101f46",
+   "reason": "duplicate image content; canonical first training/query row retained"
+  },
+  {
+   "file": "n02093256_5988.jpg",
+   "list": "test",
+   "label": 109,
+   "index_in_released_list": 10737,
+   "sha256": "bf32fb3158de077ada30e0873ff2aa783168b1741fe059c20c1f76c6f1131e4e",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02093256_4090.jpg",
+   "list": "test",
+   "label": 109,
+   "index_in_released_list": 10742,
+   "sha256": "a9abeea1d94ba152f7557451d1684880d04ee42bc0949f8218d73220c7f88f2b",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02093256_6177.jpg",
+   "list": "test",
+   "label": 109,
+   "index_in_released_list": 10769,
+   "sha256": "a29c9b3fcd839d1aaccf05cc273b0366a077a2a0a5133c7d2e258639fae1d21e",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02093859_3209.jpg",
+   "list": "test",
+   "label": 110,
+   "index_in_released_list": 10857,
+   "sha256": "6d6328b045009c5e99348a4009b64d40ea7809da455313f82d2e7cd63adde5c1",
+   "reason": "duplicate image content; canonical first training/query row retained"
+  },
+  {
+   "file": "n02098105_2456.jpg",
+   "list": "test",
+   "label": 111,
+   "index_in_released_list": 11077,
+   "sha256": "3180080adc12d4a8460a7b5c2fec0ffa25055604648bc3a0c3b52557d3df3909",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02098105_2945.jpg",
+   "list": "test",
+   "label": 111,
+   "index_in_released_list": 11121,
+   "sha256": "549e872d5f202ef6a670dddef66623d63466654e7b425bc2139fc3158d254aa6",
+   "reason": "duplicate image content; canonical first training/query row retained"
+  },
+  {
+   "file": "n02106030_14811.jpg",
+   "list": "test",
+   "label": 115,
+   "index_in_released_list": 11651,
+   "sha256": "60494df0a963da6fc31233c2c123c9c5478f3a87262ae69beb849b6f2f36958a",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02106030_10021.jpg",
+   "list": "test",
+   "label": 115,
+   "index_in_released_list": 11664,
+   "sha256": "0ec9221912a41c737f0ca82704b536e9078c30190d166d7d299a1f4bbc11eaad",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02106030_16338.jpg",
+   "list": "test",
+   "label": 115,
+   "index_in_released_list": 11685,
+   "sha256": "06b55353333fb9eb29fb3062fbcc0bbc6b564516ed2c8c66b252ebbe94eb4a76",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02106030_2522.jpg",
+   "list": "test",
+   "label": 115,
+   "index_in_released_list": 11694,
+   "sha256": "bafccc45fd529ec379d42bbb6b06944620f96d849dcc7826af35e01565738f2d",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02106030_873.jpg",
+   "list": "test",
+   "label": 115,
+   "index_in_released_list": 11695,
+   "sha256": "2bc0c6b305823b784079b835e579425c3200f85182e03da5198ed949fda36b8a",
+   "reason": "conflicting semantic labels for identical image content"
+  },
+  {
+   "file": "n02098286_830.jpg",
+   "list": "test",
+   "label": 119,
+   "index_in_released_list": 12245,
+   "sha256": "0748075871605ec08fb74b46b3848a0db5b5f4d67553b4a031be534f018896b6",
+   "reason": "conflicting semantic labels for identical image content"
+  }
+ ],
+ "aircraft": []
+}

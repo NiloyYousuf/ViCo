@@ -1,0 +1,7 @@
+numpy>=1.23
+scipy>=1.10
+torch>=1.13
+pillow
+pytest
+# Feature extraction only (GPU recommended):
+# clip @ git+https://github.com/openai/CLIP.git
